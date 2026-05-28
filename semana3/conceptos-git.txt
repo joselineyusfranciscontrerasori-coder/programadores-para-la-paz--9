@@ -1,0 +1,3 @@
+El repositorio  es donde se aguarda y se organiza la  información y archivos para modificar  y compartir  fácilmente
+El commit es donde se aguarda un proyecto
+el push nos ayuda a enviar la actividad directamente al repositorio
